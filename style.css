@@ -1,0 +1,40 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    background: linear-gradient(45deg, rgb(49, 47, 123), rgb(46, 110, 162));
+    background-attachment: fixed;
+}
+
+.frame{
+    text-align: center;
+}
+
+img {
+    display:inline-block;
+    margin-top: 70px;
+    width: 600px;
+    height: 300px;
+    border-radius: 20px;
+    border: 2px solid whitesmoke;
+    box-shadow: 11px -3px 20px 8px rgba(63, 121, 220, 0.74);
+}
+
+button {
+    background: linear-gradient(45deg, rgb(49, 47, 123), rgb(103, 145, 179));
+    border-radius: 50px;
+    border: 2px solid whitesmoke;
+    color: whitesmoke;
+    width: 350px;
+    height: 50px;
+    font-size: 18px;
+    margin: 35px;
+    box-shadow: 11px -3px 20px 8px rgba(63, 121, 220, 0.74); 
+}
